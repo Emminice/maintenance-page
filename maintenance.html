@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>EH Code | Back soon</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500&family=Sora:wght@700;800&display=swap">
+<style>
+  :root{--bg:#f7f9fc;--card:#ffffff;--fg:#14213d;--muted:#4a556e;--blue:#2457e6;--line:rgba(36,87,230,.12);color-scheme:light}
+  @media (prefers-color-scheme:dark){:root{--bg:#0d1526;--card:#152038;--fg:#f1f4fb;--muted:#b4bed3;--blue:#6d92ff;--line:rgba(109,146,255,.15);color-scheme:dark}}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:24px;overflow-x:hidden;font-family:Lexend,system-ui,sans-serif;color:var(--fg);text-align:center;
+    background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/48px 48px,var(--bg)}
+  h1,.brand{font-family:Sora,system-ui,sans-serif}
+  .shape{position:fixed;border-radius:28%;background:var(--blue);opacity:.12;animation:float 9s ease-in-out infinite;pointer-events:none}
+  .s1{width:130px;height:130px;top:8%;left:-30px}
+  .s2{width:70px;height:70px;top:16%;right:10%;border-radius:50%;animation-delay:-3s}
+  .s3{width:190px;height:190px;bottom:-50px;right:-40px;animation-delay:-5s}
+  .s4{width:46px;height:46px;bottom:14%;left:14%;animation-delay:-7s}
+  main{position:relative;width:100%;max-width:520px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:40px 28px;box-shadow:0 30px 60px -30px rgba(36,87,230,.4);animation:rise .7s ease-out}
+  .brand{font-size:1.25rem;font-weight:800;margin-bottom:28px}
+  .brand span{color:var(--blue)}
+  .loader{position:relative;width:120px;height:120px;margin:0 auto 28px;animation:float 5s ease-in-out infinite}
+  .loader::before,.loader::after{content:"";position:absolute;inset:0;border-radius:50%;border:5px solid var(--line);border-top-color:var(--blue);animation:spin 1.4s linear infinite}
+  .loader::after{inset:16px;animation-duration:2.2s;animation-direction:reverse}
+  .loader svg{position:absolute;inset:36px;width:48px;height:48px;color:var(--blue)}
+  h1{font-size:clamp(1.6rem,6vw,2.2rem);margin-bottom:12px}
+  p{color:var(--muted);line-height:1.7}
+  .dots{display:flex;justify-content:center;gap:7px;margin:24px 0}
+  .dots i{width:9px;height:9px;border-radius:50%;background:var(--blue);animation:bounce 1.2s ease-in-out infinite}
+  .dots i:nth-child(2){animation-delay:.15s}
+  .dots i:nth-child(3){animation-delay:.3s}
+  button{font:500 1rem Lexend,system-ui,sans-serif;border:0;border-radius:12px;background:#2457e6;color:#fff;padding:13px 28px;cursor:pointer;transition:transform .2s,box-shadow .2s}
+  button:hover{transform:translateY(-2px);box-shadow:0 12px 24px -10px #2457e6}
+  @keyframes float{50%{transform:translateY(-18px) rotate(8deg)}}
+  .loader{animation-name:bob}
+  @keyframes bob{50%{transform:translateY(-10px)}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes rise{from{opacity:0;transform:translateY(20px)}}
+  @keyframes bounce{40%{transform:translateY(-8px)}}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+  <div class="shape s1"></div><div class="shape s2"></div><div class="shape s3"></div><div class="shape s4"></div>
+  <main>
+    <div class="brand">EH <span>Code</span></div>
+    <div class="loader" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>
+    </div>
+    <h1>Oops… we’ll be right back</h1>
+    <p>Our website isn’t available for viewing right now. This may be due to maintenance, so please check back later.</p>
+    <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+    <button type="button" onclick="location.reload()">Check again</button>
+  </main>
+</body>
+</html>
